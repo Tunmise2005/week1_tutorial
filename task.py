@@ -14,3 +14,7 @@ name = "Onasanya Precious Oluwatunmise"
 level = "300 level"
 subject = "Mathematics"
 print(f"My name is {name}, I am in {level} and My best subject is {subject}")
+
+# TASK 5
+poem = "Green fields stretch wide beneath the sun,\nVoices rise in hope, a thousand as one,\nNigeria beats strong - her journey's just begun."
+print(f"""{poem}""")
