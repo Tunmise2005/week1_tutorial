@@ -13,4 +13,4 @@ print("Time\tMONDAY\tTUESDAY\tWEDNESDAY\tTHURSDAY\tFRIDAY\n8:00am\tMaths\tEnglis
 name = "Onasanya Precious Oluwatunmise"
 level = "300 level"
 subject = "Mathematics"
-print(f"My name is {name}, I am in {level}, my best subject is {subject}")
+print(f"My name is {name}, I am in {level} and My best subject is {subject}")
